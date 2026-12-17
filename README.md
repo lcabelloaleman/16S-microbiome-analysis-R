@@ -95,10 +95,30 @@ Cabello-Alemán, L., Carpena-Istán, V., Fenoy, E., Pérez, J., Hernández-Maque
 
 **DOI:** [10.1007/s00248-026-02875-3](https://doi.org/10.1007/s00248-026-02875-3)
 
-## Author and acknowledgements
 
-**Lucía Cabello-Alemán** — first author of the associated publication; biotechnologist, researcher and MSc Bioinformatics student.
+## Authors and contributions
 
-The original investigation and analyses were collaborative. I acknowledge the contributions of all co-authors and research collaborators. Please cite the associated publication when referring to the study.
+**Repository maintainer:** Lucía Cabello-Alemán
+
+**Original research and data analysis:** Lucía Cabello-Alemán
+and Víctor Carpena-Istán, in collaboration with the research team.
+
+**Research co-authors:**
+
+- Víctor Carpena-Istán
+- Encarnación Fenoy
+- Javier Pérez
+- Rafael Hernández-Maqueda
+- Luz Boyero
+- José Jesús Casas
+- María José López
+
+This repository contains curated and simplified versions
+of the original R scripts, prepared and maintained by
+Lucía Cabello-Alemán.
+
+Please cite the associated publication when referring
+to the original research.
+
 
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7304-4491)
